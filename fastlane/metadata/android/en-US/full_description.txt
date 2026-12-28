@@ -1,0 +1,12 @@
+Störspiel guides you through your table tennis training.
+
+• Drills with a diagram: arrows show stroke and spin
+• Training plans with a timer per drill, player switch and breaks
+• Sounds even with the phone locked
+• Weekly schedule: today's plan starts with one tap
+• Share plans and drills by QR code or file
+• Training log with export as JSON and CSV
+
+The app has no internet permission, needs no account and uses no Google services. Your drills and plans are JSON files in a folder you choose.
+
+The included example drills are in German.

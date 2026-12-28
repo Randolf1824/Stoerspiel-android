@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <!-- Before Android 12 the system cannot know the chosen appearance, so it shows no window while the app starts:
+         the first picture is the app's own, in the right colours (SPEC 6.10). -->
+    <bool name="without_start_window">true</bool>
+</resources>

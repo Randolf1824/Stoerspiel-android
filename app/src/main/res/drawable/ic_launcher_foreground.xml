@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Tischplatte -->
+    <path
+        android:fillColor="#1B4D3E"
+        android:pathData="M36,31H72V77H36Z" />
+    <!-- Randlinie -->
+    <path
+        android:fillColor="#EDEDEA"
+        android:fillType="evenOdd"
+        android:pathData="M39,34H69V74H39ZM41,36H67V72H41Z" />
+    <!-- Netzkante -->
+    <path
+        android:fillColor="#8A8A86"
+        android:pathData="M30,51.3H78V56.7H30Z" />
+    <!-- Netzband -->
+    <path
+        android:fillColor="#EDEDEA"
+        android:pathData="M30,52.4H78V55.6H30Z" />
+    <!-- Netzpfosten -->
+    <path
+        android:fillColor="#8A8A86"
+        android:pathData="M26.4,54a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0ZM74.4,54a3.6,3.6 0 1,0 7.2,0a3.6,3.6 0 1,0 -7.2,0Z" />
+    <!-- Ball -->
+    <path
+        android:fillColor="#EDEDEA"
+        android:pathData="M55,65a5,5 0 1,0 10,0a5,5 0 1,0 -10,0Z" />
+</vector>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <string name="app_name">Störspiel</string>
+    <string name="notification_channel">Training</string>
+    <string name="notification_player_a">%1$s · Player A</string>
+    <string name="notification_player_b">%1$s · Player B</string>
+    <string name="notification_countdown">Get ready: %1$s</string>
+    <string name="notification_pause">Pause</string>
+    <string name="notification_progress">Exercise %1$d of %2$d</string>
+    <string name="notification_paused">%1$s · paused at %2$s</string>
+    <string name="notification_resume">Resume</string>
+    <string name="notification_skip">Skip</string>
+    <string name="notification_stop">Stop</string>
+</resources>

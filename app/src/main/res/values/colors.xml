@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<!-- The token bg of DESIGN.md, for the window that is drawn before the first screen. -->
+<resources>
+    <color name="window_background">#EDEDEA</color>
+    <color name="notification_accent">#1B4D3E</color>
+</resources>

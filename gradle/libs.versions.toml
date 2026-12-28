@@ -1,0 +1,90 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Versions pinned on 2026-12-12. Sources:
+# AGP <-> API-Level <-> Gradle: https://developer.android.com/build/releases/about-agp
+#   (API 37.1 needs AGP >= 9.3.1; AGP 9.3 needs Gradle >= 9.5.0)
+# Kotlin <-> Gradle/AGP: https://kotlinlang.org/docs/gradle-configure-project.html
+#   (KGP 2.4.21: Gradle <= 9.7.0, AGP <= 9.3.1; 2.5.0 not officially supported for this combination yet)
+# Compose Multiplatform: https://github.com/JetBrains/compose-multiplatform/releases/tag/v1.13.0
+#   (requires compileSdk 37.1, bundles Hot Reload 1.3.0)
+# Gradle itself: gradle/wrapper/gradle-wrapper.properties
+[versions]
+agp = "9.3.1"
+kotlin = "2.4.21"
+compose = "1.13.0"
+hotReload = "1.3.0"
+activityCompose = "1.13.0"
+junit5 = "5.14.5"
+junit4 = "4.13.2"
+robolectric = "4.18.1"
+androidxTestCore = "1.7.0"
+androidxTestRunner = "1.7.0"
+androidxTestExtJunit = "1.3.0"
+# Settings storage (SPEC 5.4). Apache-2.0.
+datastore = "1.3.0"
+# Apache-2.0. Same version that Compose Multiplatform already resolves for the app.
+coroutines = "1.11.0"
+# ViewModel and lifecycle-aware state collection. Apache-2.0. Same version that Compose Multiplatform already
+# resolves for the app.
+lifecycle = "2.10.0"
+# Flow assertions in unit tests only. Apache-2.0.
+turbine = "1.2.1"
+# QR codes, writing and reading (SPEC 6.6). Apache-2.0. The plain library: no activities, no Google services.
+zxing = "3.5.4"
+# Camera preview and frames for the QR scanner (SPEC 6.6). Apache-2.0, AndroidX.
+# camera-view pulls in the video library and with it Media3, whose manifest asks for ACCESS_NETWORK_STATE; the
+# app manifest removes that again (SPEC §7).
+camerax = "1.7.0"
+# Training log (SPEC 5.2). Apache-2.0, AndroidX. Latest stable 2.x, on the SQLite of the device: no native library.
+# Room 3 only offers the driver API and has just had deadlocks in transactions fixed (3.0.2, 3.0.3).
+#   https://developer.android.com/jetpack/androidx/releases/room
+room = "2.8.5"
+# Generates the code of Room at build time; nothing of it is in the app. Apache-2.0. Its version no longer follows
+# that of Kotlin: KSP needs Gradle >= 8.13 and KGP >= 2.2.10 (2.3.15), handles Kotlin 2.4 and the Kotlin built into
+# AGP 9 since 2.3.10, with a fix for its task dependencies in 2.3.16.
+#   https://github.com/google/ksp/releases
+ksp = "2.3.16"
+
+[libraries]
+compose-ui = { module = "org.jetbrains.compose.ui:ui", version.ref = "compose" }
+compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "compose" }
+compose-foundation = { module = "org.jetbrains.compose.foundation:foundation", version.ref = "compose" }
+compose-material3 = { module = "org.jetbrains.compose.material3:material3", version.ref = "compose" }
+compose-resources = { module = "org.jetbrains.compose.components:components-resources", version.ref = "compose" }
+compose-uiTestJunit4 = { module = "org.jetbrains.compose.ui:ui-test-junit4", version.ref = "compose" }
+# JetBrains does not publish this one; AndroidX has the same version number as Compose Multiplatform.
+compose-uiTestManifest = { module = "androidx.compose.ui:ui-test-manifest", version.ref = "compose" }
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "activityCompose" }
+androidx-lifecycle-viewmodel = { module = "androidx.lifecycle:lifecycle-viewmodel", version.ref = "lifecycle" }
+# viewModel() for the editors, scoped to their own store. Apache-2.0, same version as the other lifecycle libraries.
+androidx-lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version.ref = "lifecycle" }
+androidx-lifecycle-runtime-compose = { module = "androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
+turbine = { module = "app.cash.turbine:turbine", version.ref = "turbine" }
+androidx-datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore" }
+kotlinx-coroutines-android = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-android", version.ref = "coroutines" }
+kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines" }
+junit5 = { module = "org.junit.jupiter:junit-jupiter", version.ref = "junit5" }
+junit5-launcher = { module = "org.junit.platform:junit-platform-launcher" }
+junit4 = { module = "junit:junit", version.ref = "junit4" }
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
+robolectric = { module = "org.robolectric:robolectric", version.ref = "robolectric" }
+androidx-test-core = { module = "androidx.test:core", version.ref = "androidxTestCore" }
+androidx-test-runner = { module = "androidx.test:runner", version.ref = "androidxTestRunner" }
+androidx-test-extJunit = { module = "androidx.test.ext:junit", version.ref = "androidxTestExtJunit" }
+
+androidx-camera-camera2 = { module = "androidx.camera:camera-camera2", version.ref = "camerax" }
+androidx-camera-lifecycle = { module = "androidx.camera:camera-lifecycle", version.ref = "camerax" }
+androidx-camera-view = { module = "androidx.camera:camera-view", version.ref = "camerax" }
+androidx-room-runtime = { module = "androidx.room:room-runtime", version.ref = "room" }
+androidx-room-compiler = { module = "androidx.room:room-compiler", version.ref = "room" }
+zxing-core = { module = "com.google.zxing:core", version.ref = "zxing" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-kmp-library = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }
+kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin" }
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+compose-multiplatform = { id = "org.jetbrains.compose", version.ref = "compose" }
+ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+androidx-room = { id = "androidx.room", version.ref = "room" }
+compose-hotReload = { id = "org.jetbrains.compose.hot-reload", version.ref = "hotReload" }

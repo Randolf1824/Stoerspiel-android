@@ -1,0 +1,10 @@
+Störspiel führt durch dein Tischtennis-Training.
+
+• Übungen mit Zeichnung: Pfeile zeigen Schlagart und Schnitt
+• Trainingspläne mit Timer je Übung, Spielerwechsel und Pausen
+• Töne auch bei gesperrtem Handy
+• Wochenplan: Der Plan von heute startet mit einem Tipp
+• Pläne und Übungen per QR-Code oder Datei weitergeben
+• Trainingsprotokoll mit Export als JSON und CSV
+
+Die App hat keine Internet-Berechtigung, braucht kein Konto und nutzt keine Google-Dienste. Deine Übungen und Pläne liegen als JSON-Dateien in einem Ordner, den du wählst.
