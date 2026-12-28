@@ -26,7 +26,7 @@ tasks.test {
 }
 
 tasks.test {
-    val testdata = rootProject.layout.projectDirectory.dir("../testdata")
+    val testdata = rootProject.layout.projectDirectory.dir("testdata")
     inputs.dir(testdata).withPropertyName("testdata").withPathSensitivity(PathSensitivity.RELATIVE)
     systemProperty("testdata.dir", testdata.asFile.absolutePath)
 }

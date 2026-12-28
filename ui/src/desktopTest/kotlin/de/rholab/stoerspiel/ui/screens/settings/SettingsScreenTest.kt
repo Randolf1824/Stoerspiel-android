@@ -106,9 +106,9 @@ class SettingsScreenTest {
             assertTrue(text.length > 500, component.name)
         }
         fun packaged(name: String) = runBlocking { Res.readBytes("files/licenses/$name").decodeToString() }
-        assertEquals(File("../../LICENSE").readText(), packaged("GPL-3.0.txt"))
-        assertEquals(File("../../licenses/Archivo-OFL.txt").readText(), packaged("Archivo-OFL.txt"))
-        assertEquals(File("../../licenses/JSONTestSuite-MIT.txt").readText(), packaged("JSONTestSuite-MIT.txt"))
+        assertEquals(File("../LICENSE").readText(), packaged("GPL-3.0.txt"))
+        assertEquals(File("../licenses/Archivo-OFL.txt").readText(), packaged("Archivo-OFL.txt"))
+        assertEquals(File("../licenses/JSONTestSuite-MIT.txt").readText(), packaged("JSONTestSuite-MIT.txt"))
     }
 
     @Test

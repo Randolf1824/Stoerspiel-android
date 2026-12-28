@@ -1,0 +1,18 @@
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+*.apk
+*.aab
+
+# Secrets: never in the repository
+keystore.properties
+*.jks
+*.keystore
+
+# Local tooling
+.claude/
+CLAUDE.md
+AGENTS.md

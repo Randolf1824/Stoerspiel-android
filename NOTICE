@@ -1,0 +1,24 @@
+Störspiel
+Copyright (C) 2026 Randy Bartels
+
+Dieses Programm ist freie Software: Sie können es unter den Bedingungen der
+GNU General Public License, Version 3 oder (nach Ihrer Wahl) jeder späteren
+Version, weitergeben und/oder modifizieren. Siehe die Datei LICENSE.
+
+Zusätzliche Bedingung nach GPL-3.0 §7(b) (Namensnennung):
+Wer den Code oder Teile davon weitergibt oder in eigene Projekte übernimmt,
+muss diese Urheberangabe erhalten und in der Oberfläche oder Dokumentation des
+abgeleiteten Werks sichtbar nennen:
+
+  "Enthält Code aus Störspiel von Randy Bartels,
+   https://gitea.home.rholab.de/Randy/Stoerspiel"
+
+Drittkomponenten
+- AndroidX (Jetpack Compose, CameraX, Room, DataStore, Media3 u. a.), Compose Multiplatform, Kotlin,
+  kotlinx.coroutines, kotlinx.serialization, ZXing, Okio, Guava, Dagger, AutoValue, Error Prone, J2ObjC, JSpecify,
+  JSR-305, javax.inject, jakarta.inject, JetBrains Annotations: Apache License 2.0
+- Protocol Buffers (in DataStore), libyuv (in CameraX): BSD-3-Clause
+- Checker Framework (checker-qual): MIT
+  Die Lizenztexte liegen in der App unter Einstellungen → Über (android_app/ui/src/commonMain/composeResources/files/licenses/).
+- Archivo (Schrift), SIL Open Font License 1.1 – siehe licenses/Archivo-OFL.txt
+- JSONTestSuite (nur Testdaten, Nicolas Seriot), MIT – siehe licenses/JSONTestSuite-MIT.txt

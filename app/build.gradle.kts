@@ -32,7 +32,7 @@ android {
     testOptions {
         unitTests.isIncludeAndroidResources = true
         unitTests.all {
-            val testdata = rootProject.layout.projectDirectory.dir("../testdata")
+            val testdata = rootProject.layout.projectDirectory.dir("testdata")
             it.inputs.dir(testdata).withPropertyName("testdata").withPathSensitivity(PathSensitivity.RELATIVE)
             it.systemProperty("testdata.dir", testdata.asFile.absolutePath)
         }
