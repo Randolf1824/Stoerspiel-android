@@ -22,7 +22,7 @@ import de.rholab.stoerspiel.ui.theme.StoerspielTheme
 import org.jetbrains.compose.resources.stringResource
 
 /** Shown as text only: the app cannot open it (SPEC §9). */
-internal const val REPOSITORY = "https://gitea.home.rholab.de/Randy/Stoerspiel"
+internal const val REPOSITORY = "https://github.com/Randolf1824/Stoerspiel-android"
 
 /** Names and licences are not translated. */
 private const val LICENCE_AND_AUTHOR = "GPL-3.0-or-later · Randy Bartels"
